@@ -22,7 +22,7 @@
         "react-chartjs-2": "^5.2.0",
         "react-dom": "^18.2.0",
         "react-hot-toast": "^2.4.1",
-        "react-router-dom": "^6.30.3",
+        "react-router-dom": "^6.30.6",
         "reactflow": "^11.10.0",
         "tailwind-merge": "^2.1.0",
         "three": "^0.159.0",
